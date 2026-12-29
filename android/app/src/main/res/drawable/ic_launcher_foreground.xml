@@ -1,0 +1,31 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Snow-capped alpine mountain silhouette -->
+    <path
+        android:fillColor="#E2ECF7"
+        android:pathData="M24,62 L44,32 L58,50 L68,38 L84,62 Z" />
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M44,32 L51,44 L44,41 L38,44 Z" />
+    <!-- Stylized red snowplow truck body -->
+    <path
+        android:fillColor="#C84B31"
+        android:pathData="M30,62 h32 v14 h-32 z" />
+    <path
+        android:fillColor="#C84B31"
+        android:pathData="M42,54 h14 v10 h-14 z" />
+    <!-- Amber plow blade -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M62,64 L74,60 L72,76 L62,76 Z" />
+    <!-- Wheels -->
+    <path
+        android:fillColor="#1B1E24"
+        android:pathData="M38,76 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path
+        android:fillColor="#1B1E24"
+        android:pathData="M56,76 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+</vector>
