@@ -1,0 +1,6 @@
+{
+  "name": "Snowbound Valley",
+  "description": "A cozy 3D isometric snow-plowing game set in a glowing alpine mountain town. Drift to chain plow combos, clear every street, upgrade your rig, and brave the blizzard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
